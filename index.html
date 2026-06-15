@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baggage Store | Plantilla Premium de Tienda de Ropa</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="Descubre la mejor selección de ropa, calzado y accesorios premium. Estilo, calidad y actitud para los que viven diferente. Envíos a todo el país y pago contra entrega.">
+    <!-- Preload Hero Image to prevent delay (LCP Optimization) -->
+    <link rel="preload" as="image" href="imagenes/hero principal.jpg">
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================================================
+       TOP INFO BAR
+       ========================================================================== -->
+    <div class="topbar">
+        <div class="container topbar-content">
+            <div class="topbar-left">
+                <span>
+                    <!-- Delivery Truck SVG -->
+                    <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M20 8H17V4H3C1.89 4 1 4.89 1 6V17H3C3 18.66 4.34 20 6 20S9 18.66 9 17H15C15 18.66 16.34 20 18 20S21 18.66 21 17H23V12L20 8M6 18.5C5.17 18.5 4.5 17.83 4.5 17S5.17 15.5 6 15.5 7.5 16.17 7.5 17 6.83 18.5 6 18.5M18 18.5C17.17 18.5 16.5 17.83 16.5 17S17.17 15.5 18 15.5 19.5 16.17 19.5 17 18.83 18.5 18 18.5M17 12V9.5H19.5L21.4 12H17Z"/></svg>
+                    ENVÍOS A TODO EL PAÍS
+                </span>
+                <span>• PAGO CONTRA ENTREGA</span>
+            </div>
+            <div class="topbar-right">
+                <div class="topbar-socials">
+                    <span style="color: var(--text-muted); margin-right: 0.5rem;">SÍGUENOS</span>
+                    <!-- Instagram SVG -->
+                    <a href="https://instagram.com" target="_blank" aria-label="Síguenos en Instagram">
+                        <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z"/></svg>
+                    </a>
+                    <!-- Facebook SVG -->
+                    <a href="https://facebook.com" target="_blank" aria-label="Síguenos en Facebook">
+                        <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.95 14.22 5.95C15.32 5.95 16.47 6.15 16.47 6.15V8.62H15.2C13.96 8.62 13.57 9.39 13.57 10.18V12.06H16.35L15.91 14.96H13.57V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+                    </a>
+                </div>
+                <div class="topbar-links">
+                    <a href="#cuenta">
+                        <!-- Account/User SVG -->
+                        <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,15.79 20,18V20H4V18C4,15.79 7.58,14 12,14Z"/></svg>
+                        MI CUENTA
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       STICKY NAVBAR
+       ========================================================================== -->
+    <header class="header-main" id="header">
+        <div class="container nav-container">
+            <!-- Brand Logo -->
+            <a href="#" class="logo" aria-label="Baggage Store Inicio">
+                <h1 class="logo-text">Baggage</h1>
+                <span class="logo-sub">Store</span>
+            </a>
+
+            <!-- Hamburger Button (Mobile) -->
+            <button class="menu-btn" id="menu-btn" aria-label="Menú de Navegación">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#" class="nav-link active">Inicio</a>
+                <a href="#catalogo" class="nav-link">Catálogo</a>
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+                <a href="#ubicacion" class="nav-link">Ubicación</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+
+            <!-- Nav Actions -->
+            <div class="nav-actions">
+                <!-- WhatsApp Header Contact -->
+                <a href="https://wa.me/573123456789" target="_blank" class="btn btn-outline btn-nav-contact">
+                    <!-- WhatsApp SVG -->
+                    <svg class="icon-svg-sm" viewBox="0 0 24 24" style="fill: #25d366;"><path d="M12.04 2C6.53 2 2.05 6.48 2.05 12C2.05 13.76 2.51 15.48 3.39 17L2 22L7.14 20.65C8.61 21.45 10.28 21.88 12.04 21.88C17.56 21.88 22.04 17.4 22.04 11.88C22.04 6.48 17.56 2 12.04 2M12.04 3.85C16.47 3.85 20.06 7.45 20.06 11.88C20.06 16.32 16.47 19.92 12.04 19.92C10.45 19.92 8.93 19.5 7.62 18.7L7.31 18.5L4.25 19.3L5.07 16.3L4.85 15.96C3.96 14.56 3.5 12.95 3.5 11.88C3.5 7.45 7.1 3.85 12.04 3.85M9.11 7.24C8.92 7.24 8.62 7.31 8.36 7.59C8.11 7.87 7.39 8.59 7.39 10.05C7.39 11.5 8.45 12.93 8.6 13.14C8.75 13.35 10.66 16.3 13.6 17.57C14.3 17.87 14.84 18.05 15.26 18.18C15.97 18.4 16.61 18.37 17.12 18.3C17.69 18.21 18.88 17.57 19.13 16.87C19.38 16.16 19.38 15.56 19.3 15.44C19.23 15.32 19.04 15.25 18.75 15.11C18.46 14.97 17.03 14.26 16.76 14.17C16.5 14.07 16.3 14.02 16.11 14.31C15.92 14.6 15.39 15.23 15.23 15.41C15.07 15.6 14.91 15.62 14.62 15.48C14.33 15.33 13.4 15.03 12.3 14.05C11.45 13.29 10.88 12.35 10.71 12.06C10.55 11.77 10.53 11.61 10.68 11.47C10.81 11.34 10.97 11.13 11.12 10.95C11.27 10.77 11.32 10.65 11.42 10.45C11.52 10.25 11.47 10.08 11.4 9.93C11.33 9.79 10.77 8.4 10.53 7.84C10.3 7.28 10.06 7.36 9.88 7.36C9.72 7.36 9.53 7.24 9.34 7.24C9.15 7.24 8.92 7.24 9.11 7.24Z"/></svg>
+                    Escríbenos
+                </a>
+
+                <!-- Custom Cart Icon -->
+                <button class="cart-trigger" id="cart-trigger" aria-label="Ver Carrito de Compras">
+                    <!-- Cart SVG -->
+                    <svg class="icon-svg" viewBox="0 0 24 24"><path d="M17 18C15.89 18 15 18.89 15 20C15 21.1 15.89 22 17 22C18.1 22 19 21.1 19 20C19 18.89 18.1 18 17 18M7 18C5.89 18 5 18.89 5 20C5 21.1 5.89 22 7 22C8.1 22 9 21.1 9 20C9 18.89 8.1 18 7 18M1 2H4.27L5.21 4H20C20.55 4 21 4.45 21 5C21 5.17 20.95 5.34 20.88 5.5L17.3 11.97C16.96 12.58 16.3 13 15.55 13H8.1L7.2 14.63L7.17 14.75C7.17 14.89 7.28 15 7.42 15H19V17H7C5.89 17 5 16.1 5 15C5 14.65 5.09 14.32 5.24 14.04L6.6 11.59L3 3H1V2M15.55 11L18.47 5.75L6.04 6.07L8.55 11H15.55Z"/></svg>
+                    <span class="cart-count" id="cart-count-badge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       HERO MAIN SECTION
+       ========================================================================== -->
+    <main class="hero" id="inicio">
+        <!-- Background Wrapper to prevent jumpiness on load -->
+        <div class="hero-bg-container">
+            <div class="hero-bg"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Estilo. Calidad. Actitud.</span>
+                <h2 class="hero-title">Para los que viven diferente</h2>
+                <p class="hero-desc">Ropa, accesorios y calzado seleccionados cuidadosamente para acompañarte y destacar en cada momento.</p>
+                <div class="hero-actions">
+                    <a href="#catalogo" class="btn btn-solid">Ver Catálogo</a>
+                    <a href="https://wa.me/573123456789" target="_blank" class="btn btn-outline">
+                        <!-- WhatsApp SVG -->
+                        <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M12.04 2C6.53 2 2.05 6.48 2.05 12C2.05 13.76 2.51 15.48 3.39 17L2 22L7.14 20.65C8.61 21.45 10.28 21.88 12.04 21.88C17.56 21.88 22.04 17.4 22.04 11.88C22.04 6.48 17.56 2 12.04 2M12.04 3.85C16.47 3.85 20.06 7.45 20.06 11.88C20.06 16.32 16.47 19.92 12.04 19.92C10.45 19.92 8.93 19.5 7.62 18.7L7.31 18.5L4.25 19.3L5.07 16.3L4.85 15.96C3.96 14.56 3.5 12.95 3.5 11.88C3.5 7.45 7.1 3.85 12.04 3.85M9.11 7.24C8.92 7.24 8.62 7.31 8.36 7.59C8.11 7.87 7.39 8.59 7.39 10.05C7.39 11.5 8.45 12.93 8.6 13.14C8.75 13.35 10.66 16.3 13.6 17.57C14.3 17.87 14.84 18.05 15.26 18.18C15.97 18.4 16.61 18.37 17.12 18.3C17.69 18.21 18.88 17.57 19.13 16.87C19.38 16.16 19.38 15.56 19.3 15.44C19.23 15.32 19.04 15.25 18.75 15.11C18.46 14.97 17.03 14.26 16.76 14.17C16.5 14.07 16.3 14.02 16.11 14.31C15.92 14.6 15.39 15.23 15.23 15.41C15.07 15.6 14.91 15.62 14.62 15.48C14.33 15.33 13.4 15.03 12.3 14.05C11.45 13.29 10.88 12.35 10.71 12.06C10.55 11.77 10.53 11.61 10.68 11.47C10.81 11.34 10.97 11.13 11.12 10.95C11.27 10.77 11.32 10.65 11.42 10.45C11.52 10.25 11.47 10.08 11.4 9.93C11.33 9.79 10.77 8.4 10.53 7.84C10.3 7.28 10.06 7.36 9.88 7.36C9.72 7.36 9.53 7.24 9.34 7.24C9.15 7.24 8.92 7.24 9.11 7.24Z"/></svg>
+                        Escríbenos
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==========================================================================
+       FEATURES BAR / RIBBON
+       ========================================================================== -->
+    <section class="features-bar">
+        <div class="container">
+            <div class="features-grid">
+                <!-- Feature item 1 -->
+                <div class="feature-item reveal">
+                    <div class="feature-icon-wrapper">
+                        <!-- Shipping Truck SVG -->
+                        <svg class="icon-svg" viewBox="0 0 24 24"><path d="M20 8H17V4H3C1.89 4 1 4.89 1 6V17H3C3 18.66 4.34 20 6 20S9 18.66 9 17H15C15 18.66 16.34 20 18 20S21 18.66 21 17H23V12L20 8M6 18.5C5.17 18.5 4.5 17.83 4.5 17S5.17 15.5 6 15.5 7.5 16.17 7.5 17 6.83 18.5 6 18.5M18 18.5C17.17 18.5 16.5 17.83 16.5 17S17.17 15.5 18 15.5 19.5 16.17 19.5 17 18.83 18.5 18 18.5M17 12V9.5H19.5L21.4 12H17Z"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="feature-title">Envíos a todo el país</h3>
+                        <p class="feature-desc">Rápidos, confiables y con seguimiento.</p>
+                    </div>
+                </div>
+                <!-- Feature item 2 -->
+                <div class="feature-item reveal">
+                    <div class="feature-icon-wrapper">
+                        <!-- Cash Payment SVG -->
+                        <svg class="icon-svg" viewBox="0 0 24 24"><path d="M21 18V6C21 4.9 20.1 4 19 4H5C3.9 4 3 4.9 3 6V18C3 19.1 3.9 20 5 20H19C20.1 20 21 19.1 21 18M19 8H5V6H19V8M19 18H5V12H19V18M15 14H17V16H15V14M11 14H13V16H11V14Z"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="feature-title">Pago contra entrega</h3>
+                        <p class="feature-desc">Paga al recibir en tu puerta. Compra seguro.</p>
+                    </div>
+                </div>
+                <!-- Feature item 3 -->
+                <div class="feature-item reveal">
+                    <div class="feature-icon-wrapper">
+                        <!-- Quality Shield SVG -->
+                        <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M16.5,9.5L15.08,8.08L10.5,12.67L8.92,11.08L7.5,12.5L10.5,15.5L16.5,9.5Z"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="feature-title">Productos de calidad</h3>
+                        <p class="feature-desc">Garantizada y seleccionada para ti.</p>
+                    </div>
+                </div>
+                <!-- Feature item 4 -->
+                <div class="feature-item reveal">
+                    <div class="feature-icon-wrapper">
+                        <!-- Custom Headset SVG -->
+                        <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12,2A9,9 0 0,0 3,11V18A3,3 0 0,0 6,21H9V13H5V11A7,7 0 0,1 12,4A7,7 0 0,1 19,11V13H15V21H18A3,3 0 0,0 21,18V11A9,9 0 0,0 12,2M7,15H8V19H7V15M16,15H17V19H16V15Z"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="feature-title">Atención personalizada</h3>
+                        <p class="feature-desc">Te asesoramos siempre por chat direct.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       CATEGORIES DESTACADAS SECTION
+       ========================================================================== -->
+    <section class="categories section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Tu Estilo Definido</span>
+                <h2 class="section-title">Categorías Destacadas</h2>
+            </div>
+
+            <div class="categories-grid">
+                <!-- ROPA Category -->
+                <div class="category-card reveal" onclick="document.querySelector('[data-filter=ropa]').click(); window.location='#catalogo';">
+                    <img src="imagenes/caio-coelho-QRN47la37gw-unsplash.jpg" alt="Ropa BAGGAGE STORE" class="category-img" loading="lazy">
+                    <div class="category-overlay"></div>
+                    <div class="category-content">
+                        <div class="category-badge-icon">
+                            <!-- Shirt SVG -->
+                            <svg class="icon-svg" viewBox="0 0 24 24"><path d="M20,2H16L14,5L12,2L10,5L8,2H4A2,2 0 0,0 2,4V9A2,2 0 0,0 4,11H6V22H18V11H20A2,2 0 0,0 22,9V4A2,2 0 0,0 20,2M16,9H8V4H16V9M16,20H8V11H16V20Z"/></svg>
+                        </div>
+                        <h3 class="category-title">Ropa</h3>
+                        <span class="category-action">Ver productos</span>
+                    </div>
+                </div>
+
+                <!-- CALZADO Category -->
+                <div class="category-card reveal" onclick="document.querySelector('[data-filter=calzado]').click(); window.location='#catalogo';">
+                    <img src="imagenes/mintosko-Ro0PNXcpCus-unsplash.jpg" alt="Calzado BAGGAGE STORE" class="category-img" loading="lazy">
+                    <div class="category-overlay"></div>
+                    <div class="category-content">
+                        <div class="category-badge-icon">
+                            <!-- Shoe SVG -->
+                            <svg class="icon-svg" viewBox="0 0 24 24"><path d="M21.3,10.08L20.22,7.3A3.6,3.6 0 0,0 16.92,5H13.5V7H16.92A1.6,1.6 0 0,1 18.39,8L19.2,10.08L14.71,10.4C13.58,10.48 12.6,11.23 12.2,12.28L10.3,17.22L6,15.78V10H3V19L11,21.67L13.7,14.67C14,13.8 14.8,13.24 15.75,13.18L21.3,12.78A1,1 0 0,0 22,11.78C22,11.08 21.7,10.48 21.3,10.08Z"/></svg>
+                        </div>
+                        <h3 class="category-title">Calzado</h3>
+                        <span class="category-action">Ver productos</span>
+                    </div>
+                </div>
+
+                <!-- ACCESORIOS Category -->
+                <div class="category-card reveal" onclick="document.querySelector('[data-filter=accesorios]').click(); window.location='#catalogo';">
+                    <img src="imagenes/faith-yarn-Wr0TpKqf26s-unsplash.jpg" alt="Accesorios BAGGAGE STORE" class="category-img" loading="lazy">
+                    <div class="category-overlay"></div>
+                    <div class="category-content">
+                        <div class="category-badge-icon">
+                            <!-- Backpack/Bag SVG -->
+                            <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12,2A3,3 0 0,0 9,5V6H7A3,3 0 0,0 4,9V18A3,3 0 0,0 7,21H17A3,3 0 0,0 20,18V9A3,3 0 0,0 17,6H15V5A3,3 0 0,0 12,2M12,4A1,1 0 0,1 13,5V6H11V5A1,1 0 0,1 12,4M7,8H17A1,1 0 0,1 18,9V18A1,1 0 0,1 17,19H7A1,1 0 0,1 6,9V9A1,1 0 0,1 7,8M9,11V13H15V11H9Z"/></svg>
+                        </div>
+                        <h3 class="category-title">Accesorios</h3>
+                        <span class="category-action">Ver productos</span>
+                    </div>
+                </div>
+
+                <!-- GORRAS Category -->
+                <div class="category-card reveal" onclick="document.querySelector('[data-filter=gorras]').click(); window.location='#catalogo';">
+                    <img src="imagenes/tamas-pap-N7lIJLtAegc-unsplash.jpg" alt="Gorras BAGGAGE STORE" class="category-img" loading="lazy">
+                    <div class="category-overlay"></div>
+                    <div class="category-content">
+                        <div class="category-badge-icon">
+                            <!-- Cap Hat SVG -->
+                            <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12,4A8,8 0 0,0 4,12H1C1,12.55 1.45,13 2,13H3V17A1,1 0 0,0 4,18H20A1,1 0 0,0 21,17V13H22C22.55,13 23,12.55 23,12H20A8,8 0 0,0 12,4M5,16V13H19V16H5M12,6A6,6 0 0,1 18,12H6A6,6 0 0,1 12,6Z"/></svg>
+                        </div>
+                        <h3 class="category-title">Gorras</h3>
+                        <span class="category-action">Ver productos</span>
+                    </div>
+                </div>
+
+                <!-- BOTTOMS Category -->
+                <div class="category-card reveal" onclick="document.querySelector('[data-filter=bottoms]').click(); window.location='#catalogo';">
+                    <img src="imagenes/justin-buisson-JU5_bUxr5Rg-unsplash.jpg" alt="Pantalones BAGGAGE STORE" class="category-img" loading="lazy">
+                    <div class="category-overlay"></div>
+                    <div class="category-content">
+                        <div class="category-badge-icon">
+                            <!-- Pants/Bottoms SVG -->
+                            <svg class="icon-svg" viewBox="0 0 24 24"><path d="M6,2L8,8H16L18,2H20L19,22H13.5L13,11L12.5,22H7L6,2M11,4H7L8,7H11V4M13,4V7H16L17,4H13Z"/></svg>
+                        </div>
+                        <h3 class="category-title">Bottoms</h3>
+                        <span class="category-action">Ver productos</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="categories-btn-container reveal">
+                <a href="#catalogo" class="btn btn-primary">Ver todo el catálogo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       INTERACTIVE PRODUCT CATALOGUE
+       ========================================================================== -->
+    <section class="catalog section-padding" id="catalogo">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Exclusividad Urbana</span>
+                <h2 class="section-title">Nuestras Prendas</h2>
+            </div>
+
+            <!-- Category Filter Menu -->
+            <div class="catalog-filters reveal">
+                <button class="filter-btn active" data-filter="all">Todo</button>
+                <button class="filter-btn" data-filter="ropa">Ropa</button>
+                <button class="filter-btn" data-filter="calzado">Calzado</button>
+                <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+                <button class="filter-btn" data-filter="gorras">Gorras</button>
+                <button class="filter-btn" data-filter="bottoms">Bottoms</button>
+            </div>
+
+            <!-- Catalog Controls (Search, Sort, Count) -->
+            <div class="catalog-controls reveal">
+                <div class="search-box">
+                    <svg class="icon-svg-sm search-icon" viewBox="0 0 24 24"><path d="M9.5,3A6.5,6.5 0 0,1 16,9.5C16,11.11 15.41,12.59 14.44,13.73L14.71,14H15.5L20.5,19L19,20.5L14,15.5V14.71L13.73,14.44C12.59,15.41 11.11,16 9.5,16A6.5,6.5 0 0,1 3,9.5A6.5,6.5 0 0,1 9.5,3M9.5,5C7,5 5,7 5,9.5C5,12 7,14 9.5,14C12,14 14,12 14,9.5C14,7 12,5 9.5,5Z"/></svg>
+                    <input type="text" id="search-input" placeholder="Buscar prendas..." aria-label="Buscar productos">
+                </div>
+                <div class="sort-box">
+                    <span class="sort-label">Ordenar:</span>
+                    <select id="sort-select" aria-label="Ordenar productos">
+                        <option value="featured">Destacados</option>
+                        <option value="price-low-high">Precio: Menor a Mayor</option>
+                        <option value="price-high-low">Precio: Mayor a Menor</option>
+                        <option value="name-asc">Nombre: A - Z</option>
+                    </select>
+                </div>
+                <div class="results-count">
+                    <span id="results-count-num">0</span> prendas encontradas
+                </div>
+            </div>
+
+            <!-- Dynamic Products Grid -->
+            <div class="products-grid" id="products-container">
+                <!-- Rendered dynamically by script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       PHILOSOPHY SECTION ("NOSOTROS")
+       ========================================================================== -->
+    <section class="philosophy section-padding" id="nosotros">
+        <div class="container">
+            <div class="philosophy-grid">
+                <!-- Column 1: Image & Premium Overlay badge -->
+                <div class="philosophy-media reveal">
+                    <div class="philosophy-img-wrapper">
+                        <img src="imagenes/caio-coelho-xFmXLq_KJxg-unsplash.jpg" alt="Nuestra actitud urbana" class="philosophy-img" loading="lazy">
+                    </div>
+                    <div class="philosophy-stat-card glass-badge">
+                        <p class="stat-num">Desde</p>
+                        <p class="stat-text">2019 / Colombia</p>
+                    </div>
+                </div>
+
+                <!-- Column 2: Text content & checklist -->
+                <div class="philosophy-text-content reveal">
+                    <span class="philosophy-tagline">Nuestra Filosofía</span>
+                    <h2 class="philosophy-title">Prendas con actitud. Hechas para durar.</h2>
+                    <p class="philosophy-desc">En Baggage Store, no vendemos solo moda urbana. Seleccionamos cuidadosamente prendas que proyectan actitud, combinando siluetas modernas con materiales de alta durabilidad y detalles funcionales.</p>
+                    
+                    <div class="philosophy-points">
+                        <div class="philosophy-point">
+                            <div class="point-check-wrapper">
+                                <!-- Checkmark SVG -->
+                                <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                            </div>
+                            <span class="point-text">Materiales Heavyweight seleccionados para alta durabilidad.</span>
+                        </div>
+                        <div class="philosophy-point">
+                            <div class="point-check-wrapper">
+                                <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                            </div>
+                            <span class="point-text">Siluetas urbanas relajadas y estéticas atemporales.</span>
+                        </div>
+                        <div class="philosophy-point">
+                            <div class="point-check-wrapper">
+                                <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                            </div>
+                            <span class="point-text">Asesoría de estilo uno-a-uno a través de WhatsApp.</span>
+                        </div>
+                    </div>
+
+                    <a href="#catalogo" class="btn btn-solid">Explorar Colección</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       INTERACTIVE CART SIDE DRAWER
+       ========================================================================== -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3 class="cart-drawer-title">
+                <!-- Cart Icon -->
+                <svg class="icon-svg" viewBox="0 0 24 24"><path d="M17 18C15.89 18 15 18.89 15 20C15 21.1 15.89 22 17 22C18.1 22 19 21.1 19 20C19 18.89 18.1 18 17 18M7 18C5.89 18 5 18.89 5 20C5 21.1 5.89 22 7 22C8.1 22 9 21.1 9 20C9 18.89 8.1 18 7 18M1 2H4.27L5.21 4H20C20.55 4 21 4.45 21 5C21 5.17 20.95 5.34 20.88 5.5L17.3 11.97C16.96 12.58 16.3 13 15.55 13H8.1L7.2 14.63L7.17 14.75C7.17 14.89 7.28 15 7.42 15H19V17H7C5.89 17 5 16.1 5 15C5 14.65 5.09 14.32 5.24 14.04L6.6 11.59L3 3H1V2M15.55 11L18.47 5.75L6.04 6.07L8.55 11H15.55Z"/></svg>
+                Tu Carrito
+            </h3>
+            <button class="cart-drawer-close" id="cart-close-btn" aria-label="Cerrar Carrito">
+                <!-- Close cross SVG -->
+                <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/></svg>
+            </button>
+        </div>
+
+        <!-- Dynamic Cart Items list -->
+        <div class="cart-items-container" id="cart-items-container">
+            <!-- Populated dynamically by script.js -->
+        </div>
+
+        <!-- Total Box / Checkout action -->
+        <div class="cart-drawer-footer">
+            <div class="cart-summary-row">
+                <span class="cart-summary-label">Subtotal</span>
+                <span class="cart-summary-val" id="cart-total-val">$0</span>
+            </div>
+            
+            <button class="cart-checkout-btn" id="checkout-btn">
+                <!-- WhatsApp Icon -->
+                <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12.04 2C6.53 2 2.05 6.48 2.05 12C2.05 13.76 2.51 15.48 3.39 17L2 22L7.14 20.65C8.61 21.45 10.28 21.88 12.04 21.88C17.56 21.88 22.04 17.4 22.04 11.88C22.04 6.48 17.56 2 12.04 2M12.04 3.85C16.47 3.85 20.06 7.45 20.06 11.88C20.06 16.32 16.47 19.92 12.04 19.92C10.45 19.92 8.93 19.5 7.62 18.7L7.31 18.5L4.25 19.3L5.07 16.3L4.85 15.96C3.96 14.56 3.5 12.95 3.5 11.88C3.5 7.45 7.1 3.85 12.04 3.85M9.11 7.24C8.92 7.24 8.62 7.31 8.36 7.59C8.11 7.87 7.39 8.59 7.39 10.05C7.39 11.5 8.45 12.93 8.6 13.14C8.75 13.35 10.66 16.3 13.6 17.57C14.3 17.87 14.84 18.05 15.26 18.18C15.97 18.4 16.61 18.37 17.12 18.3C17.69 18.21 18.88 17.57 19.13 16.87C19.38 16.16 19.38 15.56 19.3 15.44C19.23 15.32 19.04 15.25 18.75 15.11C18.46 14.97 17.03 14.26 16.76 14.17C16.5 14.07 16.3 14.02 16.11 14.31C15.92 14.6 15.39 15.23 15.23 15.41C15.07 15.6 14.91 15.62 14.62 15.48C14.33 15.33 13.4 15.03 12.3 14.05C11.45 13.29 10.88 12.35 10.71 12.06C10.55 11.77 10.53 11.61 10.68 11.47C10.81 11.34 10.97 11.13 11.12 10.95C11.27 10.77 11.32 10.65 11.42 10.45C11.52 10.25 11.47 10.08 11.4 9.93C11.33 9.79 10.77 8.4 10.53 7.84C10.3 7.28 10.06 7.36 9.88 7.36C9.72 7.36 9.53 7.24 9.34 7.24C9.15 7.24 8.92 7.24 9.11 7.24Z"/></svg>
+                Finalizar Compra por WhatsApp
+            </button>
+            <p class="cart-drawer-note">Genera tu pedido y coordina el pago y despacho directo con un asesor en WhatsApp.</p>
+        </div>
+    </aside>
+
+    <!-- ==========================================================================
+       FOOTER PREMIUM
+       ========================================================================== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container footer-grid">
+                <!-- Column 1: Logo & brand detail -->
+                <div class="footer-brand reveal">
+                    <a href="#" class="logo footer-logo" aria-label="Baggage Store Inicio">
+                        <span class="logo-text">Baggage</span>
+                        <span class="logo-sub">Store</span>
+                    </a>
+                    <p class="footer-desc">Curamos la mejor indumentaria streetwear del país. Enfocados en materiales de alta resistencia y siluetas con actitud.</p>
+                    <div style="display: flex; gap: 1rem;">
+                        <!-- Social links -->
+                        <a href="https://instagram.com" target="_blank" class="point-check-wrapper" aria-label="Instagram Link" style="width: 38px; height: 38px;">
+                            <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z"/></svg>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" class="point-check-wrapper" aria-label="Facebook Link" style="width: 38px; height: 38px;">
+                            <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.95 14.22 5.95C15.32 5.95 16.47 6.15 16.47 6.15V8.62H15.2C13.96 8.62 13.57 9.39 13.57 10.18V12.06H16.35L15.91 14.96H13.57V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick navigation -->
+                <div class="footer-links-box reveal">
+                    <h3 class="footer-title">Enlaces</h3>
+                    <div class="footer-links">
+                        <a href="#inicio">Inicio</a>
+                        <a href="#catalogo">Catálogo</a>
+                        <a href="#nosotros">Nosotros</a>
+                        <a href="#ubicacion">Ubicación</a>
+                        <a href="#contacto">Contacto</a>
+                    </div>
+                </div>
+
+                <!-- Column 3: Contact & Store details from reference image -->
+                <div class="footer-contacts reveal" id="contacto">
+                    <h3 class="footer-title">Contacto</h3>
+                    
+                    <!-- Ubicación -->
+                    <div class="footer-contact-item" id="ubicacion">
+                        <div class="footer-contact-icon">
+                            <!-- Location SVG -->
+                            <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12C2,17.5 12,22 12,22C12,22 22,17.5 22,12A10,10 0 0,0 12,2M12,6A4,4 0 0,1 16,10A4,4 0 0,1 12,14A4,4 0 0,1 8,10A4,4 0 0,1 12,6M12,8A2,2 0 0,0 10,10A2,2 0 0,0 12,12A2,2 0 0,0 14,10A2,2 0 0,0 12,8Z"/></svg>
+                        </div>
+                        <div class="footer-contact-info">
+                            <h4 class="footer-contact-title">Nuestra Ubicación</h4>
+                            <p class="footer-contact-text">Cúcuta, Norte de Santander<br>Colombia</p>
+                            <a href="https://maps.google.com" target="_blank" class="footer-contact-action">Ver en Google Maps</a>
+                        </div>
+                    </div>
+
+                    <!-- Escríbenos -->
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                            <!-- WhatsApp SVG -->
+                            <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M12.04 2C6.53 2 2.05 6.48 2.05 12C2.05 13.76 2.51 15.48 3.39 17L2 22L7.14 20.65C8.61 21.45 10.28 21.88 12.04 21.88C17.56 21.88 22.04 17.4 22.04 11.88C22.04 6.48 17.56 2 12.04 2M12.04 3.85C16.47 3.85 20.06 7.45 20.06 11.88C20.06 16.32 16.47 19.92 12.04 19.92C10.45 19.92 8.93 19.5 7.62 18.7L7.31 18.5L4.25 19.3L5.07 16.3L4.85 15.96C3.96 14.56 3.5 12.95 3.5 11.88C3.5 7.45 7.1 3.85 12.04 3.85M9.11 7.24C8.92 7.24 8.62 7.31 8.36 7.59C8.11 7.87 7.39 8.59 7.39 10.05C7.39 11.5 8.45 12.93 8.6 13.14C8.75 13.35 10.66 16.3 13.6 17.57C14.3 17.87 14.84 18.05 15.26 18.18C15.97 18.4 16.61 18.37 17.12 18.3C17.69 18.21 18.88 17.57 19.13 16.87C19.38 16.16 19.38 15.56 19.3 15.44C19.23 15.32 19.04 15.25 18.75 15.11C18.46 14.97 17.03 14.26 16.76 14.17C16.5 14.07 16.3 14.02 16.11 14.31C15.92 14.6 15.39 15.23 15.23 15.41C15.07 15.6 14.91 15.62 14.62 15.48C14.33 15.33 13.4 15.03 12.3 14.05C11.45 13.29 10.88 12.35 10.71 12.06C10.55 11.77 10.53 11.61 10.68 11.47C10.81 11.34 10.97 11.13 11.12 10.95C11.27 10.77 11.32 10.65 11.42 10.45C11.52 10.25 11.47 10.08 11.4 9.93C11.33 9.79 10.77 8.4 10.53 7.84C10.3 7.28 10.06 7.36 9.88 7.36C9.72 7.36 9.53 7.24 9.34 7.24C9.15 7.24 8.92 7.24 9.11 7.24Z"/></svg>
+                        </div>
+                        <div class="footer-contact-info">
+                            <h4 class="footer-contact-title">Escríbenos</h4>
+                            <p class="footer-contact-text">Asesoría personalizada<br>por WhatsApp</p>
+                            <a href="https://wa.me/573123456789" target="_blank" class="footer-contact-action">Ir a WhatsApp</a>
+                        </div>
+                    </div>
+
+                    <!-- Grupo Mayorista -->
+                    <div class="footer-contact-item">
+                        <div class="footer-contact-icon">
+                            <!-- Group/Users SVG -->
+                            <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M16 17V19H2V17C2 14.34 7.33 13 10 13C12.67 13 18 14.34 18 17M12.5 10C12.5 8.62 11.38 7.5 10 7.5C8.62 7.5 7.5 8.62 7.5 10C7.5 11.38 8.62 12.5 10 12.5C11.38 12.5 12.5 11.38 12.5 10M20 17V19H22V17C22 15.13 18.5 14.07 17.07 13.68C17.66 14.62 18 15.74 18 17H20M16 10C16 11.38 14.88 12.5 13.5 12.5C13.2 12.5 12.92 12.44 12.66 12.34C13.18 11.71 13.5 10.89 13.5 10C13.5 9.11 13.18 8.29 12.66 7.66C12.92 7.56 13.2 7.5 13.5 7.5C14.88 7.5 16 8.62 16 10Z"/></svg>
+                        </div>
+                        <div class="footer-contact-info">
+                            <h4 class="footer-contact-title">Grupo Mayorista</h4>
+                            <p class="footer-contact-text">Únete a nuestro canal y<br>recibe novedades</p>
+                            <a href="https://wa.me/573123456789" target="_blank" class="footer-contact-action">Unirme al grupo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="footer-newsletter reveal">
+                    <h3 class="footer-title">Boletín</h3>
+                    <p class="footer-newsletter-text">Suscríbete para recibir lanzamientos de colecciones y ofertas exclusivas de Baggage Store.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('¡Gracias por suscribirte!'); this.reset();">
+                        <input type="email" placeholder="Tu correo electrónico" class="newsletter-input" required aria-label="Ingresa tu correo electrónico">
+                        <button type="submit" class="newsletter-submit" aria-label="Suscribirse">
+                            <!-- Send Arrow SVG -->
+                            <svg class="icon-svg-sm" viewBox="0 0 24 24" style="fill: currentColor;"><path d="M2,21L23,12L2,3V10L17,12L2,14V21Z"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <p class="footer-copy">&copy; 2026 <span>Baggage Store</span>. Todos los derechos reservados. Diseñado como plantilla Premium.</p>
+                <div class="footer-bottom-links">
+                    <a href="#catalogo">Catálogo</a>
+                    <a href="#nosotros">Nosotros</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+       QUICK VIEW MODAL
+       ========================================================================== -->
+    <div class="quickview-overlay" id="quickview-overlay"></div>
+    <div class="quickview-modal" id="quickview-modal" role="dialog" aria-modal="true" aria-labelledby="qv-title">
+        <button class="qv-close-btn" id="qv-close-btn" aria-label="Cerrar Vista Rápida">
+            <svg class="icon-svg" viewBox="0 0 24 24"><path d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/></svg>
+        </button>
+        <div class="qv-container">
+            <div class="qv-media-col">
+                <div class="qv-img-wrapper">
+                    <span class="product-tag tag-new" id="qv-badge" style="display:none;"></span>
+                    <img src="" alt="" id="qv-img">
+                </div>
+            </div>
+            <div class="qv-details-col">
+                <span class="product-category" id="qv-category">Categoría</span>
+                <h2 class="qv-title" id="qv-title">Nombre del Producto</h2>
+                <div class="qv-price-box">
+                    <span class="product-price" id="qv-price">$0</span>
+                    <span class="product-price-old" id="qv-old-price" style="display:none;">$0</span>
+                </div>
+                <div class="qv-divider"></div>
+                <p class="qv-desc" id="qv-desc">Descripción detallada del producto.</p>
+                
+                <div class="qv-divider"></div>
+                
+                <div class="qv-size-wrapper" id="qv-size-wrapper">
+                    <span class="qv-section-title">Seleccionar Talla:</span>
+                    <div class="size-selector" id="qv-size-selector">
+                        <!-- Populated by script.js -->
+                    </div>
+                </div>
+
+                <div class="qv-actions">
+                    <button class="btn btn-primary qv-add-btn" id="qv-add-btn">
+                        <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M17 18C15.89 18 15 18.89 15 20C15 21.1 15.89 22 17 22C18.1 22 19 21.1 19 20C19 18.89 18.1 18 17 18M7 18C5.89 18 5 18.89 5 20C5 21.1 5.89 22 7 22C8.1 22 9 21.1 9 20C9 18.89 8.1 18 7 18M1 2H4.27L5.21 4H20C20.55 4 21 4.45 21 5C21 5.17 20.95 5.34 20.88 5.5L17.3 11.97C16.96 12.58 16.3 13 15.55 13H8.1L7.2 14.63L7.17 14.75C7.17 14.89 7.28 15 7.42 15H19V17H7C5.89 17 5 16.1 5 15C5 14.65 5.09 14.32 5.24 14.04L6.6 11.59L3 3H1V2M15.55 11L18.47 5.75L6.04 6.07L8.55 11H15.55Z"/></svg>
+                        Añadir al Carrito
+                    </button>
+                </div>
+
+                <div class="qv-trust-badges">
+                    <div class="qv-trust-badge">
+                        <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M20 8H17V4H3C1.89 4 1 4.89 1 6V17H3C3 18.66 4.34 20 6 20S9 18.66 9 17H15C15 18.66 16.34 20 18 20S21 18.66 21 17H23V12L20 8M6 18.5C5.17 18.5 4.5 17.83 4.5 17S5.17 15.5 6 15.5 7.5 16.17 7.5 17 6.83 18.5 6 18.5M18 18.5C17.17 18.5 16.5 17.83 16.5 17S17.17 15.5 18 15.5 19.5 16.17 19.5 17 18.83 18.5 18 18.5M17 12V9.5H19.5L21.4 12H17Z"/></svg>
+                        <span>Pago Contra Entrega Colombia</span>
+                    </div>
+                    <div class="qv-trust-badge">
+                        <svg class="icon-svg-sm" viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M16.5,9.5L15.08,8.08L10.5,12.67L8.92,11.08L7.5,12.5L10.5,15.5L16.5,9.5Z"/></svg>
+                        <span>Garantía de Calidad</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       FLOATING INTERACTIVE UTILITIES (WHATSAPP CHAT & SCROLL-TOP)
+       ========================================================================== -->
+    <!-- WhatsApp float -->
+    <a href="https://wa.me/573123456789" target="_blank" class="whatsapp-float" id="whatsapp-float-btn" aria-label="Escríbenos por WhatsApp">
+        <!-- WhatsApp SVG -->
+        <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12.04 2C6.53 2 2.05 6.48 2.05 12C2.05 13.76 2.51 15.48 3.39 17L2 22L7.14 20.65C8.61 21.45 10.28 21.88 12.04 21.88C17.56 21.88 22.04 17.4 22.04 11.88C22.04 6.48 17.56 2 12.04 2M12.04 3.85C16.47 3.85 20.06 7.45 20.06 11.88C20.06 16.32 16.47 19.92 12.04 19.92C10.45 19.92 8.93 19.5 7.62 18.7L7.31 18.5L4.25 19.3L5.07 16.3L4.85 15.96C3.96 14.56 3.5 12.95 3.5 11.88C3.5 7.45 7.1 3.85 12.04 3.85M9.11 7.24C8.92 7.24 8.62 7.31 8.36 7.59C8.11 7.87 7.39 8.59 7.39 10.05C7.39 11.5 8.45 12.93 8.6 13.14C8.75 13.35 10.66 16.3 13.6 17.57C14.3 17.87 14.84 18.05 15.26 18.18C15.97 18.4 16.61 18.37 17.12 18.3C17.69 18.21 18.88 17.57 19.13 16.87C19.38 16.16 19.38 15.56 19.3 15.44C19.23 15.32 19.04 15.25 18.75 15.11C18.46 14.97 17.03 14.26 16.76 14.17C16.5 14.07 16.3 14.02 16.11 14.31C15.92 14.6 15.39 15.23 15.23 15.41C15.07 15.6 14.91 15.62 14.62 15.48C14.33 15.33 13.4 15.03 12.3 14.05C11.45 13.29 10.88 12.35 10.71 12.06C10.55 11.77 10.53 11.61 10.68 11.47C10.81 11.34 10.97 11.13 11.12 10.95C11.27 10.77 11.32 10.65 11.42 10.45C11.52 10.25 11.47 10.08 11.4 9.93C11.33 9.79 10.77 8.4 10.53 7.84C10.3 7.28 10.06 7.36 9.88 7.36C9.72 7.36 9.53 7.24 9.34 7.24C9.15 7.24 8.92 7.24 9.11 7.24Z"/></svg>
+        <span>¿Te ayudamos?</span>
+    </a>
+
+    <!-- Scroll Top button -->
+    <button class="scroll-top" id="scroll-top-btn" aria-label="Volver arriba">
+        <!-- Chevron Up SVG -->
+        <svg class="icon-svg" viewBox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"/></svg>
+    </button>
+
+    <!-- Main JavaScript Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
